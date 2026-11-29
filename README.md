@@ -2,7 +2,7 @@
 
 A Streamlit analytics app that turns live TMDB movie and TV data into content strategy insights: what is in the market, what drives performance, where the gaps are, and which content to prioritize next.
 
-**Live app:** https://netflixanalytics452.streamlit.app/
+**Live app:** https://content-intelligence-platform452.streamlit.app/
 **Author:** [Shreya Anekar](https://github.com/rsm-sanekar)
 
 ---
